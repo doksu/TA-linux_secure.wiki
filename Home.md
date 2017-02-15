@@ -35,9 +35,10 @@ Version 0.1.x of TA-linux_secure is compatible with:
 
 ##### Fixed issues
 
-Version 0.1.0 of TA-linux_secure fixes the following issues:
+Version 0.1.1 of TA-linux_secure fixes the following issues:
 
-- First release
+- Duplicate app FIELDALIAS
+- Sourcetype missing in linux_secure_ids eventtype
 
 ##### Known issues
 
