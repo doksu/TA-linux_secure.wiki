@@ -2,7 +2,7 @@
 
 Linux Secure Technology Add-On (TA) for Splunk
 
-This app provides linux_secure field extractions and normalisation to the Common Information Model. It is intended to replace the security-relevant aspects of the Splunk Add-on for Unix and Linux (Splunk_TA_nix).
+This app provides field extractions and normalisation to the Common Information Model for /var/log/secure and /var/log/auth.log (linux_secure sourcetype). It is intended to replace the security-relevant aspects of the Splunk Add-on for Unix and Linux (Splunk_TA_nix).
 
 ---
 
